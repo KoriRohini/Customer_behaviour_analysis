@@ -125,7 +125,7 @@ Created an interactive dashboard to visualize customer shopping behavior.
 **Step 1:** Clone the repository.
 
 ```bash
-git clone https://github.com/your-username/Customer-Shopping-Behavior-Analysis.git
+git clone https://github.com/KoriRohini/Customer-Shopping-Behavior-Analysis.git
 ```
 
 **Step 2:** Open the project folder.
