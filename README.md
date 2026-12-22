@@ -172,5 +172,5 @@ Skills: Python | SQL | PostgreSQL | Pandas | Power BI | Excel
 
 ---
 
-⭐ If you find this project useful, consider giving this repository a star!
+
 
